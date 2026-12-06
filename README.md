@@ -23,5 +23,5 @@ After editing any file, click the reload icon on the extension's card at
 brave://extensions, then refresh the SoundCloud tab.
 
 ## Notes
-- Private repo, personal use.
+- Downloading tracks the artist hasn't made available goes against SoundCloud's terms of service. Use at your own risk.
 - Stream URLs are signed and expire, so look them up fresh each time.
